@@ -1,0 +1,5 @@
+# Web framework + admin portal
+Django==6.1.4
+
+# REST API for the UI and integrations
+djangorestframework==3.18.3
