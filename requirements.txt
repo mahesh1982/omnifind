@@ -3,3 +3,9 @@ Django==6.1.4
 
 # REST API for the UI and integrations
 djangorestframework==3.18.3
+
+# PostgreSQL driver
+psycopg[binary]==3.3.9
+
+# Load secrets/settings from a .env file
+python-dotenv==1.2.4
