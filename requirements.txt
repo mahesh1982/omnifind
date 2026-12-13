@@ -9,3 +9,9 @@ psycopg[binary]==3.3.9
 
 # Load secrets/settings from a .env file
 python-dotenv==1.2.4
+
+# Vector search inside PostgreSQL (Django integration)
+pgvector==0.5.1
+
+# Local embedding model (text -> vectors)
+sentence-transformers==6.3.0
