@@ -1,5 +1,6 @@
 from django.conf import settings
 from django.db import models
+from pgvector.django import HnswIndex, VectorField
 
 
 class MediaItem(models.Model):
@@ -39,3 +40,30 @@ class MediaItem(models.Model):
 
     def __str__(self):
         return f"{self.title} ({self.media_type})"
+    
+class Chunk(models.Model):
+    media_item = models.ForeignKey(MediaItem, on_delete=models.CASCADE, related_name="chunks")
+    chunk_index = models.PositiveIntegerField()
+    text = models.TextField()
+    start_seconds = models.FloatField(null=True, blank=True)
+    end_seconds = models.FloatField(null=True, blank=True)
+    embedding = VectorField(dimensions=384)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["media_item", "chunk_index"]
+        constraints = [
+            models.UniqueConstraint(fields=["media_item", "chunk_index"], name="unique_chunk_per_item"),
+        ]
+        indexes = [
+            HnswIndex(
+                name="chunk_embedding_hnsw",
+                fields=["embedding"],
+                m=16,
+                ef_construction=64,
+                opclasses=["vector_cosine_ops"],
+            ),
+        ]
+
+    def __str__(self):
+        return f"{self.media_item.title} – chunk {self.chunk_index}"
