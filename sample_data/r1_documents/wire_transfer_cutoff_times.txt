@@ -1,0 +1,7 @@
+MapleStone Bank - Wire Transfer Cut-off Times and Fees
+
+Domestic wire transfers submitted before 4:00 PM Eastern Time on business days are sent the same day.
+Wires submitted after 4:00 PM, on weekends or on federal holidays are sent the next business day.
+International wire transfers must be submitted before 2:00 PM Eastern Time for same-day processing.
+Fees: outgoing domestic wire $25, outgoing international wire $45, incoming wires are free.
+Wire transfers cannot be cancelled once they have been sent.

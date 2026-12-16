@@ -1,0 +1,7 @@
+MapleStone Bank - ATM Withdrawal Limits
+
+Standard checking customers can withdraw up to $800 per day from ATMs.
+Premier checking customers have a daily ATM withdrawal limit of $1,500.
+Withdrawals at MapleStone ATMs are free. Other banks' ATMs charge a $3 fee per withdrawal.
+Daily limits reset at midnight Eastern Time.
+Customers can request a temporary limit increase through the mobile app or by visiting a branch.
